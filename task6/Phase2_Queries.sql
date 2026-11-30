@@ -194,119 +194,65 @@ LIMIT 10;
 -- 9 - 12   |   @Mohammad
 -- ---------------------------------------------------------------------
 
--- Q9: CCalculate the average length of stay for each critical care unit type, such as MICU,
--- SICU, ICU, and CCU. Display the unit type and its average length of stay.
+-- Q9: Calculate the average length of completed stays by critical care unit.
 SELECT
     unit_type,
-    AVG(exit_date_time - entry_date_time) AS average_length_of_stay_days
-FROM icu_stay
+    ROUND(
+        AVG(EXTRACT(EPOCH FROM (exit_date_time - entry_date_time))) / 86400,
+        2
+    ) AS average_length_of_stay_days
+FROM "Unified_ICU_Stays"
 WHERE exit_date_time IS NOT NULL
 GROUP BY unit_type
 ORDER BY unit_type;
 
--- New Query
-SELECT 
-    icu_unit AS unit_type,
-    ROUND(AVG(EXTRACT(EPOCH FROM (exit_date_time::timestamp - entry_date_time::timestamp)) / 86400), 2) AS average_length_of_stay_days
-FROM "Unified_ICU_Stays"
-WHERE exit_date_time IS NOT NULL AND exit_date_time != ''
-GROUP BY icu_unit
-ORDER BY icu_unit;
-
-
--- Q10: List patients who had a surgical procedure before entering
--- an ICU or CCU during the same admission.
+-- Q10: Find surgeries before ICU or CCU entry during the same admission.
 SELECT
-    p.name,
+    p.first_name || ' ' || p.last_name AS patient_name,
     sp.procedure_date_time,
     i.unit_type,
     i.entry_date_time
-FROM patient p
-JOIN admission a
-    ON p.patient_id = a.patient_id
-JOIN surgical_procedure sp
-    ON a.admission_id = sp.admission_id
-JOIN icu_stay i
-    ON a.admission_id = i.admission_id
-WHERE i.unit_type IN ('ICU', 'CCU')
-  AND sp.procedure_date_time < i.entry_date_time
-ORDER BY p.name;
-
--- New Query
-SELECT 
-    p.first_name || ' ' || p.last_name AS patient_name,
-    sp.procedure_date_time,
-    i.icu_unit AS unit_type,
-    i.entry_date_time
 FROM "Unified_Patients" p
-JOIN "Unified_Admissions" a ON p.global_patient_id = a.global_patient_id
-JOIN "Unified_Surgical_Procedures" sp ON a.global_admission_id = sp.global_admission_id
-JOIN "Unified_ICU_Stays" i ON a.global_admission_id = i.global_admission_id
-WHERE (i.icu_unit LIKE '%ICU%' OR i.icu_unit LIKE '%CCU%')
-  AND sp.procedure_date_time::timestamp < i.entry_date_time::timestamp
-ORDER BY patient_name;
-
-
--- Q11: Count the total number of radiology examinations for each patient,
--- including patients who have not received any examinations.
-SELECT
-    p.name,
-    COUNT(re.examination_id) AS total_radiology_exams
-FROM patient p
-LEFT JOIN admission a
-    ON p.patient_id = a.patient_id
-LEFT JOIN diagnostic_order doo
-    ON a.admission_id = doo.admission_id
-LEFT JOIN radiology_examination re
-    ON doo.order_id = re.order_id
-GROUP BY p.patient_id, p.name
-ORDER BY p.name;
-
--- New Query
-SELECT DISTINCT note_format FROM "Unified_Clinical_Notes";
-
-SELECT 
-    p.first_name || ' ' || p.last_name AS patient_name,
-    COUNT(d.global_order_id) AS total_radiology_exams
-FROM "Unified_Patients" p
-LEFT JOIN "Unified_Admissions" a 
+JOIN "Unified_Admissions" a
     ON p.global_patient_id = a.global_patient_id
-LEFT JOIN "Unified_Diagnostic_Orders" d 
-    ON a.global_admission_id = d.global_admission_id
-GROUP BY p.global_patient_id, p.first_name, p.last_name
+JOIN "Unified_Surgical_Procedures" sp
+    ON a.global_admission_id = sp.global_admission_id
+JOIN "Unified_ICU_Stays" i
+    ON a.global_admission_id = i.global_admission_id
+WHERE i.unit_type IN ('ICU', 'CCU')
+    AND sp.procedure_date_time < i.entry_date_time
 ORDER BY patient_name;
 
--- Q12: Find patients whose discharge-summary clinical note
--- contains the keyword "recovery", case-insensitively.
-SELECT DISTINCT
-    p.name
-FROM patient p
-JOIN admission a
-    ON p.patient_id = a.patient_id
-JOIN clinical_note cn
-    ON a.admission_id = cn.admission_id
-WHERE cn.type = 'Discharge Summary'
-  AND cn.contents ILIKE '%recovery%'
-ORDER BY p.name;
+-- Q11: Count radiology examinations for each patient, including zero counts.
+SELECT
+    p.first_name || ' ' || p.last_name AS patient_name,
+    COUNT(re.global_examination_id) AS total_radiology_exams
+FROM "Unified_Patients" p
+LEFT JOIN "Unified_Admissions" a
+    ON p.global_patient_id = a.global_patient_id
+LEFT JOIN "Unified_Diagnostic_Orders" d
+    ON a.global_admission_id = d.global_admission_id
+LEFT JOIN "Unified_Radiology_Examinations" re
+    ON d.global_order_id = re.global_order_id
+GROUP BY p.global_patient_id, p.first_name, p.last_name
+ORDER BY patient_name, p.global_patient_id;
 
--- New Query
-
-SELECT 
-    cn.note_format, 
-    cn.note_text 
-FROM "Unified_Clinical_Notes" cn
-LIMIT 5;
-
-SELECT DISTINCT
+-- Q12: Find patients with a discharge summary containing "recovery".
+SELECT
+    p.global_patient_id,
     p.first_name || ' ' || p.last_name AS patient_name
 FROM "Unified_Patients" p
-JOIN "Unified_Admissions" a 
-    ON p.global_patient_id = a.global_patient_id
-JOIN "Unified_Clinical_Notes" cn 
-    ON a.global_admission_id = cn.global_admission_id
-WHERE cn.note_format = 'Discharge Summary'
-  AND cn.note_text ILIKE '%recovery%'
-ORDER BY patient_name;
+WHERE EXISTS (
+    SELECT 1
+    FROM "Unified_Admissions" a
+    JOIN "Unified_Clinical_Notes" cn
+        ON cn.global_admission_id = a.global_admission_id
+    WHERE a.global_patient_id = p.global_patient_id
+        AND cn.type = 'Discharge Summary'
+        AND cn.note_text ILIKE '%recovery%'
+)
+ORDER BY patient_name, p.global_patient_id;
+
 
 -- ---------------------------------------------------------------------
 -- 13 - 16   |   @Laurent

@@ -27,7 +27,8 @@ CREATE TABLE "Unified_Physicians" (
 CREATE TABLE "Map_Physicians" (
     global_physician_id BIGINT PRIMARY KEY REFERENCES "Unified_Physicians"(global_physician_id),
     source_system VARCHAR(20) NOT NULL REFERENCES "Source_Systems"(source_system),
-    source_physician_id VARCHAR(50) NOT NULL
+    source_physician_id VARCHAR(50) NOT NULL,
+    CONSTRAINT uq_map_physicians_source UNIQUE (source_system, source_physician_id)
 );
 
 CREATE TABLE "Unified_Nurses" (
@@ -41,7 +42,8 @@ CREATE TABLE "Unified_Nurses" (
 CREATE TABLE "Map_Nurses" (
     global_nurse_id BIGINT PRIMARY KEY REFERENCES "Unified_Nurses"(global_nurse_id),
     source_system VARCHAR(20) NOT NULL REFERENCES "Source_Systems"(source_system),
-    source_nurse_id VARCHAR(50) NOT NULL
+    source_nurse_id VARCHAR(50) NOT NULL,
+    CONSTRAINT uq_map_nurses_source UNIQUE (source_system, source_nurse_id)
 );
 
 -- 2. CORE ENTITIES: PATIENTS & ADMISSIONS
@@ -64,7 +66,8 @@ CREATE TABLE "Map_Patients" (
     global_patient_id BIGINT PRIMARY KEY REFERENCES "Unified_Patients"(global_patient_id),
     source_system VARCHAR(20) NOT NULL REFERENCES "Source_Systems"(source_system),
     continent VARCHAR(50) NOT NULL,
-    source_id VARCHAR(50) NOT NULL
+    source_id VARCHAR(50) NOT NULL,
+    CONSTRAINT uq_map_patients_source UNIQUE (source_system, source_id)
 );
 
 CREATE TABLE "Unified_Admissions" (
@@ -86,7 +89,8 @@ CREATE TABLE "Unified_Admissions" (
 CREATE TABLE "Map_Admissions" (
     global_admission_id BIGINT PRIMARY KEY REFERENCES "Unified_Admissions"(global_admission_id),
     source_system VARCHAR(20) NOT NULL REFERENCES "Source_Systems"(source_system),
-    source_admission_id VARCHAR(50) NOT NULL
+    source_admission_id VARCHAR(50) NOT NULL,
+    CONSTRAINT uq_map_admissions_source UNIQUE (source_system, source_admission_id)
 );
 
 -- 3. CLINICAL & ENCOUNTER CHILD TABLES
@@ -115,14 +119,15 @@ CREATE TABLE "Unified_Triage" (
 CREATE TABLE "Map_Triage" (
     global_triage_id BIGINT PRIMARY KEY REFERENCES "Unified_Triage"(global_triage_id),
     source_system VARCHAR(20) NOT NULL REFERENCES "Source_Systems"(source_system),
-    source_triage_id VARCHAR(50) NOT NULL
+    source_triage_id VARCHAR(50) NOT NULL,
+    CONSTRAINT uq_map_triage_source UNIQUE (source_system, source_triage_id)
 );
 
 CREATE TABLE "Unified_Diagnoses" (
     global_diagnosis_id BIGINT PRIMARY KEY,
     global_admission_id BIGINT NOT NULL REFERENCES "Unified_Admissions"(global_admission_id),
     patient_id VARCHAR(50),
-    icd9_code VARCHAR(20) NOT NULL,
+    icd9_code VARCHAR(20) NOT NULL REFERENCES "Unified_ICD9_Dict"(icd9_code),
     diagnosis_date_time TIMESTAMPTZ NOT NULL,
     primary_diagnosis BOOLEAN,
     secondary_diagnosis BOOLEAN,
@@ -133,7 +138,8 @@ CREATE TABLE "Unified_Diagnoses" (
 CREATE TABLE "Map_Diagnoses" (
     global_diagnosis_id BIGINT PRIMARY KEY REFERENCES "Unified_Diagnoses"(global_diagnosis_id),
     source_system VARCHAR(20) NOT NULL REFERENCES "Source_Systems"(source_system),
-    source_diagnosis_id VARCHAR(50) NOT NULL
+    source_diagnosis_id VARCHAR(50) NOT NULL,
+    CONSTRAINT uq_map_diagnoses_source UNIQUE (source_system, source_diagnosis_id)
 );
 
 CREATE TABLE "Unified_ICU_Stays" (
@@ -154,7 +160,8 @@ CREATE TABLE "Unified_ICU_Stays" (
 CREATE TABLE "Map_ICU_Stays" (
     global_icu_id BIGINT PRIMARY KEY REFERENCES "Unified_ICU_Stays"(global_icu_id),
     source_system VARCHAR(20) NOT NULL REFERENCES "Source_Systems"(source_system),
-    source_icu_id VARCHAR(50) NOT NULL
+    source_icu_id VARCHAR(50) NOT NULL,
+    CONSTRAINT uq_map_icu_stays_source UNIQUE (source_system, source_icu_id)
 );
 
 CREATE TABLE "Unified_Clinical_Notes" (
@@ -176,7 +183,8 @@ CREATE TABLE "Unified_Clinical_Notes" (
 CREATE TABLE "Map_Clinical_Notes" (
     global_note_id BIGINT PRIMARY KEY REFERENCES "Unified_Clinical_Notes"(global_note_id),
     source_system VARCHAR(20) NOT NULL REFERENCES "Source_Systems"(source_system),
-    source_note_id VARCHAR(50) NOT NULL
+    source_note_id VARCHAR(50) NOT NULL,
+    CONSTRAINT uq_map_clinical_notes_source UNIQUE (source_system, source_note_id)
 );
 
 CREATE TABLE "Unified_Diagnostic_Orders" (
@@ -196,7 +204,8 @@ CREATE TABLE "Unified_Diagnostic_Orders" (
 CREATE TABLE "Map_Diagnostic_Orders" (
     global_order_id BIGINT PRIMARY KEY REFERENCES "Unified_Diagnostic_Orders"(global_order_id),
     source_system VARCHAR(20) NOT NULL REFERENCES "Source_Systems"(source_system),
-    source_order_id VARCHAR(50) NOT NULL
+    source_order_id VARCHAR(50) NOT NULL,
+    CONSTRAINT uq_map_diagnostic_orders_source UNIQUE (source_system, source_order_id)
 );
 
 CREATE TABLE "Unified_Radiology_Examinations" (
@@ -220,7 +229,8 @@ CREATE TABLE "Unified_Radiology_Examinations" (
 CREATE TABLE "Map_Radiology_Examinations" (
     global_examination_id BIGINT PRIMARY KEY REFERENCES "Unified_Radiology_Examinations"(global_examination_id),
     source_system VARCHAR(20) NOT NULL REFERENCES "Source_Systems"(source_system),
-    source_examination_id VARCHAR(50) NOT NULL
+    source_examination_id VARCHAR(50) NOT NULL,
+    CONSTRAINT uq_map_radiology_examinations_source UNIQUE (source_system, source_examination_id)
 );
 
 CREATE TABLE "Unified_Discharge_Records" (
@@ -239,7 +249,8 @@ CREATE TABLE "Unified_Discharge_Records" (
 CREATE TABLE "Map_Discharge_Records" (
     global_discharge_id BIGINT PRIMARY KEY REFERENCES "Unified_Discharge_Records"(global_discharge_id),
     source_system VARCHAR(20) NOT NULL REFERENCES "Source_Systems"(source_system),
-    source_discharge_id VARCHAR(50) NOT NULL
+    source_discharge_id VARCHAR(50) NOT NULL,
+    CONSTRAINT uq_map_discharge_records_source UNIQUE (source_system, source_discharge_id)
 );
 
 CREATE TABLE "Unified_Surgical_Procedures" (
@@ -257,7 +268,8 @@ CREATE TABLE "Unified_Surgical_Procedures" (
 CREATE TABLE "Map_Surgical_Procedures" (
     global_procedure_id BIGINT PRIMARY KEY REFERENCES "Unified_Surgical_Procedures"(global_procedure_id),
     source_system VARCHAR(20) NOT NULL REFERENCES "Source_Systems"(source_system),
-    source_procedure_id VARCHAR(50) NOT NULL
+    source_procedure_id VARCHAR(50) NOT NULL,
+    CONSTRAINT uq_map_surgical_procedures_source UNIQUE (source_system, source_procedure_id)
 );
 
 

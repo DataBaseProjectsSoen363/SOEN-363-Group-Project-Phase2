@@ -33,11 +33,11 @@ surgeryTimestamp    0
 
 ===== SAMPLE RECORDS =====
      surgeryId  visitId procedureCode  surgeonId  surgeryTimestamp
-208        209      997      PROC-APP          2        1773792000
-54          55      254      PROC-APP          7        1774483200
-142        143      728     PROC-CABG         10        1788652800
-233        234     1123     PROC-CHOL          7        1775174400
-224        225     1066     PROC-CHOL          9        1777420800
+166        167      837      PROC-APP          7        1779840000
+237        238     1143      PROC-APP         13        1786406400
+69          70      346     PROC-CHOL          1        1777334400
+139        140      719     PROC-CHOL          3        1770163200
+87          88      424     PROC-CABG          9        1772496000
 
 ===== SUMMARY STATISTICS =====
          surgeryId      visitId procedureCode   surgeonId  surgeryTimestamp

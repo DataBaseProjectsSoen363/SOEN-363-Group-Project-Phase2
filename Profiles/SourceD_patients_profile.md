@@ -33,11 +33,11 @@ contact         0
 
 ===== SAMPLE RECORDS =====
      patientId                                   name  dobTimestamp gender                                           contact
-171        172  {'first': 'Haruto', 'last': 'Tanaka'}     327498066      F   {'phone': '+81-81-3677-8351', 'city': 'Nagoya'}
-458        459       {'first': 'Sota', 'last': 'Ito'}    -184940333      F    {'phone': '+81-85-6617-3323', 'city': 'Osaka'}
-163        164     {'first': 'Yui', 'last': 'Suzuki'}     193405266      M    {'phone': '+81-89-6720-7995', 'city': 'Osaka'}
-46          47  {'first': 'Sakura', 'last': 'Suzuki'}    -604412333      M  {'phone': '+81-80-5247-1608', 'city': 'Sapporo'}
-79          80    {'first': 'Sota', 'last': 'Suzuki'}    -347545133      F    {'phone': '+81-90-3118-1695', 'city': 'Kyoto'}
+707        708       {'first': 'Yuki', 'last': 'Ito'}    -795529133      M    {'phone': '+81-82-1069-7060', 'city': 'Kyoto'}
+272        273  {'first': 'Haruto', 'last': 'Tanaka'}    -182002733      F    {'phone': '+81-85-5609-9998', 'city': 'Kyoto'}
+205        206    {'first': 'Hina', 'last': 'Tanaka'}    -426255533      F    {'phone': '+81-81-1790-2728', 'city': 'Kyoto'}
+72          73       {'first': 'Hina', 'last': 'Ito'}     -28729133      F    {'phone': '+81-86-5506-6361', 'city': 'Kyoto'}
+125        126       {'first': 'Sota', 'last': 'Ito'}    -558361133      M  {'phone': '+81-81-6219-6912', 'city': 'Sapporo'}
 
 ===== SUMMARY STATISTICS =====
         patientId                                  name  dobTimestamp gender                           contact

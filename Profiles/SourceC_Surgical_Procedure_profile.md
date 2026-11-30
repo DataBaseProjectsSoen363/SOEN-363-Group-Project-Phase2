@@ -33,11 +33,11 @@ SurgeonId        0
 
 ===== SAMPLE RECORDS =====
       id  admission_ref             name                 Date  SurgeonId
-87    88            435             CABG  2026-08-07T03:00:00       14.0
-116  117            634             CABG  2026-03-10T14:00:00       15.0
-46    47            276  Cholecystectomy  2026-04-21T02:00:00       14.0
-54    55            306  Cholecystectomy  2026-06-26T00:00:00       14.0
-192  193           1051  Cholecystectomy  2026-06-11T01:00:00        2.0
+201  202           1086     Appendectomy  2026-04-23T22:00:00       14.0
+42    43            253             CABG  2026-06-12T02:00:00        8.0
+166  167            883             CABG  2026-07-22T22:00:00        3.0
+95    96            502  Cholecystectomy  2026-01-10T00:00:00       10.0
+81    82            425             CABG  2026-07-13T01:00:00        5.0
 
 ===== SUMMARY STATISTICS =====
                 id  admission_ref          name                 Date   SurgeonId

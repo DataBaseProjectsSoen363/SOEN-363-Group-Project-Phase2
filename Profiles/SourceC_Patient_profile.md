@@ -38,12 +38,12 @@ Phone          0
 0
 
 ===== SAMPLE RECORDS =====
-      id  FirstName   LastName     Address          DateOfBirth Gender            Phone
-153  154      Mateo   Martinez  \n          1947-10-07T13:22:27      M  +34-607-623-974
-328  329      Mateo     Garcia  \n          1985-02-11T13:22:27      M  +34-604-264-550
-83    84  Alejandro  Rodriguez  \n          1978-04-21T13:22:27      M  +34-633-977-550
-222  223     Daniel  Rodriguez  \n          1973-09-18T13:22:27      M  +34-648-257-604
-81    82    Valeria      Perez  \n          1997-07-09T13:22:27      F  +34-632-486-167
+      id FirstName   LastName     Address          DateOfBirth Gender            Phone
+716  717    Daniel      Perez  \n          1969-10-10T13:22:27      F  +34-655-117-716
+217  218    Carmen      Perez  \n          1969-09-04T13:22:27      M  +34-621-960-363
+664  665    Daniel     Garcia  \n          1984-10-31T13:22:27      M  +34-608-112-299
+689  690     Lucia      Perez  \n          2003-03-24T13:22:27      M  +34-633-519-849
+584  585    Daniel  Rodriguez  \n          1947-12-27T13:22:27      F  +34-636-747-809
 
 ===== SUMMARY STATISTICS =====
               id FirstName LastName     Address          DateOfBirth Gender            Phone

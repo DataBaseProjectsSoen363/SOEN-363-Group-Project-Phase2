@@ -29,12 +29,12 @@ clinical_conclusion     0
 0
 
 ===== SAMPLE RECORDS =====
-     radiology_report_id                           radiologist_findings                                                interpretation              clinical_conclusion
-202                  213  Mild cardiomegaly noted. No pleural effusion.  Findings are consistent with early congestive heart failure.             No acute findings.  
-4                      5    Lungs appear clear. No focal consolidation.                 No evidence of acute fracture or dislocation.               No acute findings.
-126                  131                 Soft tissues are unremarkable.  Findings are consistent with early congestive heart failure.               No acute findings.
-74                    77                 Soft tissues are unremarkable.        Likely benign etiology. Routine follow-up recommended.  Recommend clinical correlation.
-2                      3  Mild cardiomegaly noted. No pleural effusion.                                           Unremarkable study.               No acute findings.
+     radiology_report_id                            radiologist_findings                                                interpretation                clinical_conclusion
+102                  106         No acute bony abnormalities identified.                 No evidence of acute fracture or dislocation.                 No acute findings.
+29                    31         No acute bony abnormalities identified.                 No evidence of acute fracture or dislocation.  Stable compared to prior imaging.
+59                    62     Lungs appear clear. No focal consolidation.                                           Unremarkable study.          Normal structural limits.
+147                  154   Mild cardiomegaly noted. No pleural effusion.  Findings are consistent with early congestive heart failure.          Normal structural limits.
+13                    14  Mild degenerative changes in the lumbar spine.        Likely benign etiology. Routine follow-up recommended.                 No acute findings.
 
 ===== SUMMARY STATISTICS =====
         radiology_report_id                           radiologist_findings                                                interpretation                clinical_conclusion

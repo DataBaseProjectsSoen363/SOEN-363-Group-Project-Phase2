@@ -29,12 +29,12 @@ disease_category            0
 0
 
 ===== SAMPLE RECORDS =====
-   icd9_code                        official_diagnosis_title                                  description    disease_category
-0      401.9              Unspecified essential hypertension  High blood pressure with no specific cause.  Circulatory System
-15    786.50                         Chest pain, unspecified                      Pain in the chest area.  Respiratory System
-9     531.90  Gastric ulcer, unspecified as acute or chronic                 Ulcer in the stomach lining.    Digestive System
-12     780.2                            Syncope and collapse                     Fainting or passing out.      Nervous System
-18     995.3                            Allergy, unspecified       Allergic reaction of unspecified type.       Immune System
+   icd9_code                     official_diagnosis_title                                  description      disease_category
+18     995.3                         Allergy, unspecified       Allergic reaction of unspecified type.         Immune System
+11     599.0  Urinary tract infection, site not specified             Infection in the urinary system.  Genitourinary System
+10     584.9            Acute kidney failure, unspecified              Sudden loss of kidney function.  Genitourinary System
+8     530.81                            Esophageal reflux      Gastroesophageal reflux disease (GERD).      Digestive System
+0      401.9           Unspecified essential hypertension  High blood pressure with no specific cause.    Circulatory System
 
 ===== SUMMARY STATISTICS =====
        icd9_code            official_diagnosis_title                                  description    disease_category

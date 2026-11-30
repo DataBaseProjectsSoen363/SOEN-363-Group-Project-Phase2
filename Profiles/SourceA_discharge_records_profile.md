@@ -44,12 +44,12 @@ responsible_physician     0
 0
 
 ===== SAMPLE RECORDS =====
-     discharge_record_id  admission_id  discharge_date_time         discharge_destination condition_at_discharge discharge_status                    followup_instructions followup_appointments  responsible_physician
-318                  319           325  2026-01-14 15:30:00                          Home        Fully Recovered       Discharged  Follow up with primary care in 2 weeks.            2026-01-28                      2
-296                  297           303  2026-05-19 22:00:00  Transfer to Another Hospital                 Stable       Discharged  Follow up with primary care in 2 weeks.            2026-06-02                      5
-753                  754           770  2026-05-10 15:45:00  Transfer to Another Hospital               Improved       Discharged  Follow up with primary care in 2 weeks.            2026-05-24                      5
-592                  593           607  2026-06-09 07:30:00                Rehab Facility        Fully Recovered       Discharged  Follow up with primary care in 2 weeks.            2026-06-23                      7
-305                  306           312  2026-05-25 07:15:00                Rehab Facility               Improved       Discharged  Follow up with primary care in 2 weeks.            2026-06-08                      9
+      discharge_record_id  admission_id  discharge_date_time discharge_destination condition_at_discharge discharge_status                    followup_instructions followup_appointments  responsible_physician
+511                   512           523  2026-08-28 13:15:00                  Home                 Stable       Discharged  Follow up with primary care in 2 weeks.            2026-09-11                      9
+4                       5             5  2026-04-17 10:15:00                  Home               Improved       Discharged  Follow up with primary care in 2 weeks.                   NaN                      5
+690                   691           707  2026-08-02 12:00:00        Long-Term Care        Fully Recovered       Discharged  Follow up with primary care in 2 weeks.            2026-08-16                     15
+1032                 1033          1053  2026-04-21 21:00:00                  Home        Fully Recovered       Discharged  Follow up with primary care in 2 weeks.            2026-05-05                      5
+328                   329           335  2026-06-09 04:30:00                  Home        Fully Recovered       Discharged  Follow up with primary care in 2 weeks.            2026-06-23                     14
 
 ===== SUMMARY STATISTICS =====
         discharge_record_id  admission_id  discharge_date_time discharge_destination condition_at_discharge discharge_status                    followup_instructions followup_appointments  responsible_physician

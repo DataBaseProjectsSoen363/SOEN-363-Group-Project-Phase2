@@ -38,12 +38,12 @@ home_address     0
 0
 
 ===== SAMPLE RECORDS =====
-           mrn    full_name insurance_id         dob gender_cd   contact_phone                 home_address
-257  MRN-80644  Liam Moreau   INS-323296  08/10/1984         M  01-62-13-32-10     74 Rue Victor Hugo, Lyon
-719  MRN-81090   Ava Michel   INS-750114  01/07/1956         M  01-53-98-94-30  29 rue de la paix, toulouse
-625  MRN-25134  Liam Dubois   INS-260397  19/05/1985         F  01-59-51-89-90  83 Rue de la Paix, Toulouse
-729  MRN-76080    Ava Leroy   INS-483112  23/02/1973         M  01-84-89-93-62    12 Rue Victor Hugo, Paris
-604  MRN-15879   Zoe Michel   INS-615712  14/08/1954         F  01-62-26-69-98    100 rue victor hugo, nice
+           mrn     full_name insurance_id         dob gender_cd   contact_phone                  home_address
+168  MRN-60908    Mia Moreau   INS-240796  27/01/1949         F  01-77-61-52-93  37 Rue de la Paix, Marseille
+531  MRN-98543    Mia Dubois   INS-562529  25/07/2000         F  01-44-80-85-15     75 Rue Victor Hugo, Paris
+251  MRN-45635  Chloe Michel   INS-417367  04/08/1999         M  01-89-10-26-19     74 Rue Pasteur, Marseille
+763  MRN-25373    Zoe Michel   INS-888295  19/08/2001         M  01-95-68-67-50        9 rue de la paix, lyon
+107  MRN-14660     Zoe Simon   INS-700611  23/07/1958         F  01-40-22-20-64         55 Rue Pasteur, Paris
 
 ===== SUMMARY STATISTICS =====
               mrn    full_name insurance_id         dob gender_cd   contact_phone              home_address

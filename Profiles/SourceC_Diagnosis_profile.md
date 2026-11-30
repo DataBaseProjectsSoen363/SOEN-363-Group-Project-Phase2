@@ -30,11 +30,11 @@ DoctorId     0
 
 ===== SAMPLE RECORDS =====
       ICD9Code                 Date  IsPrimary  DoctorId
-872      250.0  2026-08-12T23:00:00      False         8
-1709     272.4  2026-06-18T10:00:00       True        10
-2026     410.9  2026-07-08T01:00:00      False        13
-2157     272.4  2026-05-25T07:00:00       True         3
-1781     272.4  2026-05-30T13:00:00      False         7
+1376     250.0  2026-02-25T03:00:00      False        14
+763      272.4  2026-08-27T10:00:00       True         4
+1850     410.9  2026-06-14T17:00:00      False         5
+1948     250.0  2026-07-30T07:00:00       True        14
+2000     401.9  2026-05-15T07:00:00       True        14
 
 ===== SUMMARY STATISTICS =====
            ICD9Code                 Date IsPrimary     DoctorId

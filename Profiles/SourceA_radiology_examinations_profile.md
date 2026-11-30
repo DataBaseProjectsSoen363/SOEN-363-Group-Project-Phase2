@@ -44,12 +44,12 @@ medical_images            0
 0
 
 ===== SAMPLE RECORDS =====
-     examination_id  order_id      examination_type examination_date_time body_area_examined  referring_physician_id radiology_technician examination_status medical_images
-15               16        16  Abdominal Ultrasound   2026-04-20 11:30:00            Abdomen                      11       Tech B. Gagnon        In Progress     DICOM-6570
-198             199       199       CT Scan - Chest   2026-04-26 14:30:00              Chest                      13     Tech D. Tremblay          Finalized     DICOM-3423
-265             266       266  Abdominal Ultrasound   2026-07-24 22:00:00            Abdomen                       8       Tech B. Gagnon        In Progress     DICOM-2033
-85               86        86       CT Scan - Chest   2026-01-28 14:45:00              Chest                      10       Tech B. Gagnon          Finalized     DICOM-8879
-149             150       150       CT Scan - Chest   2026-01-28 13:00:00              Chest                       3     Tech D. Tremblay        In Progress     DICOM-5662
+    examination_id  order_id      examination_type examination_date_time body_area_examined  referring_physician_id radiology_technician examination_status medical_images
+56              57        57             MRI Brain   2026-05-30 03:45:00               Head                      15       Tech B. Gagnon        In Progress     DICOM-3464
+42              43        43  Abdominal Ultrasound   2026-07-20 23:00:00            Abdomen                       4     Tech D. Tremblay          Finalized     DICOM-1301
+18              19        19           Chest X-Ray   2026-04-03 06:00:00              Chest                       8       Tech B. Gagnon        In Progress            NaN
+44              45        45       CT Scan - Chest   2026-02-13 07:45:00              Chest                      14     Tech D. Tremblay            Pending     DICOM-4166
+47              48        48             MRI Brain   2026-06-17 15:45:00               Head                       2          Tech A. Roy        In Progress     DICOM-5592
 
 ===== SUMMARY STATISTICS =====
         examination_id     order_id examination_type examination_date_time body_area_examined  referring_physician_id radiology_technician examination_status medical_images

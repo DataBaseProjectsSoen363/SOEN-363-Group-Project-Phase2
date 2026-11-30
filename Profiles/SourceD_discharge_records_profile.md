@@ -32,12 +32,12 @@ condition             0
 0
 
 ===== SAMPLE RECORDS =====
-     dischargeId  visitId  dischargeTimestamp destination condition
-816          817      856          1789430400        HOME  Improved
-260          261      274          1769040000         SNF  Critical
-336          337      352          1779062400        HOME  Critical
-510          511      536          1769126400        HOME  Critical
-679          680      712          1789344000        HOME    Stable
+      dischargeId  visitId  dischargeTimestamp destination condition
+382           383      401          1782518400         SNF  Improved
+680           681      713          1769990400        HOME  Improved
+1085         1086     1148          1782691200        HOME  Improved
+149           150      158          1786233600        HOME  Improved
+1037         1038     1095          1768867200         SNF  Improved
 
 ===== SUMMARY STATISTICS =====
         dischargeId      visitId  dischargeTimestamp destination condition

@@ -29,12 +29,12 @@ Body             0
 0
 
 ===== SAMPLE RECORDS =====
-      id  admission_ref  DoctorId                                                                                                    Body
-473  474            530         3  <![CDATA[Subjective: Patient presents with acute distress. <br/> Objective:\n        Vitals stable.]]>
-461  462            516         8  <![CDATA[Subjective: Patient presents with acute distress. <br/> Objective:\n        Vitals stable.]]>
-911  912           1027         1  <![CDATA[Subjective: Patient presents with acute distress. <br/> Objective:\n        Vitals stable.]]>
-825  826            927        11  <![CDATA[Subjective: Patient presents with acute distress. <br/> Objective:\n        Vitals stable.]]>
-109  110            120        12  <![CDATA[Subjective: Patient presents with acute distress. <br/> Objective:\n        Vitals stable.]]>
+        id  admission_ref  DoctorId                                                                                                    Body
+1047  1048           1169         2  <![CDATA[Subjective: Patient presents with acute distress. <br/> Objective:\n        Vitals stable.]]>
+99     100            109        13  <![CDATA[Subjective: Patient presents with acute distress. <br/> Objective:\n        Vitals stable.]]>
+713    714            804         9  <![CDATA[Subjective: Patient presents with acute distress. <br/> Objective:\n        Vitals stable.]]>
+665    666            748         2  <![CDATA[Subjective: Patient presents with acute distress. <br/> Objective:\n        Vitals stable.]]>
+280    281            311        12  <![CDATA[Subjective: Patient presents with acute distress. <br/> Objective:\n        Vitals stable.]]>
 
 ===== SUMMARY STATISTICS =====
                  id  admission_ref     DoctorId                                                                                                    Body

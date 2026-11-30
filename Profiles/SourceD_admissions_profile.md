@@ -48,11 +48,11 @@ diagnosis_timestamp    0
 
 ===== SAMPLE RECORDS =====
       visitId  patientId  admitTimestamp admissionType               reason  doctorId  dischargeTimestamp       diagnosis_codes  primary_diagnosis  diagnosis_timestamp
-38         39         45      1770890400      ELECTIVE                Fever         2        1.771063e+09                   NaN                NaN                  NaN
-479       480        585      1780743600      ELECTIVE                Fever        12        1.780830e+09  410.9, 250.00, 401.9              410.9         1.780787e+09
-442       443        580      1776960000     EMERGENCY  Shortness of Breath        14        1.777219e+09                   NaN                NaN                  NaN
-1120     1121        378      1787774400     EMERGENCY  Shortness of Breath        11        1.787947e+09   410.9, 272.4, 401.9              410.9         1.787796e+09
-1178     1179         60      1780228800     EMERGENCY           Chest Pain        11        1.781093e+09   401.9, 410.9, 272.4              401.9         1.780258e+09
+1082     1083        598      1786946400     EMERGENCY           Chest Pain         7        1.787292e+09  272.4, 250.00, 410.9              272.4         1.786990e+09
+852       853        340      1771318800     EMERGENCY           Chest Pain         5        1.771405e+09  250.00, 272.4, 410.9              250.0         1.771333e+09
+932       933        595      1769990400     EMERGENCY  Shortness of Breath        14        1.770768e+09                   NaN                NaN                  NaN
+986       987       9999      1782727200     EMERGENCY           Chest Pain        15        1.783332e+09                250.00              250.0         1.782763e+09
+768       769        384      1784131200      ELECTIVE  Shortness of Breath         4        1.784822e+09                250.00              250.0         1.784142e+09
 
 ===== SUMMARY STATISTICS =====
             visitId    patientId  admitTimestamp admissionType               reason     doctorId  dischargeTimestamp diagnosis_codes  primary_diagnosis  diagnosis_timestamp

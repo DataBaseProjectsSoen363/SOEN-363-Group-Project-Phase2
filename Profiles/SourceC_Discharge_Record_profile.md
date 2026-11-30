@@ -32,12 +32,12 @@ Condition        0
 0
 
 ===== SAMPLE RECORDS =====
-      id  admission_ref        DischargeDate Destination Condition
-629  630            641  2026-06-26T02:00:00        Home  Improved
-632  633            644  2026-09-12T16:00:00        Home    Stable
-754  755            769  2026-04-30T21:00:00       Rehab  Improved
-15    16             16  2026-08-02T12:00:00        Home    Stable
-344  345            352  2026-03-01T11:00:00        Home    Stable
+        id  admission_ref        DischargeDate Destination Condition
+355    356            363  2026-05-27T13:00:00       Rehab  Improved
+1028  1029           1058  2026-04-19T08:00:00    Transfer    Stable
+704    705            718  2026-02-03T11:00:00       Rehab    Stable
+668    669            681  2026-03-31T07:00:00        Home  Improved
+687    688            700  2026-03-07T20:00:00        Home    Stable
 
 ===== SUMMARY STATISTICS =====
                  id  admission_ref        DischargeDate Destination Condition

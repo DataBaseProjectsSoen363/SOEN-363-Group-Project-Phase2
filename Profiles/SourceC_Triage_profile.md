@@ -36,11 +36,11 @@ Priority            0
 
 ===== SAMPLE RECORDS =====
         id  admission_ref  NurseId  HeartRate  OxygenSaturation Priority
-1126  1127           1127       25         79               100    ESI-5
-159    160            160       22         71                94    ESI-5
-580    581            581       20         94               100    ESI-4
-745    746            746       16         69                93    ESI-4
-702    703            703       25         93                96    ESI-4
+480    481            481       17         96                98    ESI-4
+303    304            304       19         75                95    ESI-5
+583    584            584       24         93                92    ESI-3
+1147  1148           1148       19         73                93    ESI-3
+283    284            284       19         68                94    ESI-3
 
 ===== SUMMARY STATISTICS =====
                  id  admission_ref      NurseId    HeartRate  OxygenSaturation Priority

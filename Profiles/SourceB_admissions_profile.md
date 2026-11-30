@@ -39,11 +39,11 @@ reason_text         0
 
 ===== SAMPLE RECORDS =====
      visit_id patient_mrn admitting_doctor        admit_date    discharge_date ward_code         reason_text
-636       637   MRN-61638        MRN-10004  25/01/2026 01:00  26/01/2026 01:00       MED              Fièvre
-283       284   MRN-95922        MRN-10004  12/06/2026 14:00  21/06/2026 14:00       MED  Douleur thoracique
-590       591   MRN-20745        MRN-10010  02/01/2026 06:00  03/01/2026 06:00      EMER         Traumatisme
-948       949   MRN-99071        MRN-10003  18/07/2026 19:00  20/07/2026 19:00      SURG       Essoufflement
-510       511   MRN-63433        MRN-10005  03/06/2026 22:00  09/06/2026 22:00       MED  Douleur thoracique
+717       718   MRN-25852        MRN-10008  01/06/2026 14:00  05/06/2026 14:00      SURG  Douleur thoracique
+928       929   MRN-19439        MRN-10007  10/04/2026 07:00  14/04/2026 07:00      PEDS       Essoufflement
+605       606   MRN-33659        MRN-10006  19/06/2026 18:00  24/06/2026 18:00       OBS         Traumatisme
+64         65   MRN-42546        MRN-10006  04/02/2026 21:00  10/02/2026 21:00       OBS              Fièvre
+491       492   MRN-24623        MRN-10005  12/03/2026 17:00  14/03/2026 17:00      PEDS              FIÈVRE
 
 ===== SUMMARY STATISTICS =====
            visit_id patient_mrn admitting_doctor        admit_date discharge_date ward_code         reason_text

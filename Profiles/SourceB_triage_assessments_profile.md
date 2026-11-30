@@ -47,12 +47,12 @@ allergy_note       0
 0
 
 ===== SAMPLE RECORDS =====
-      triage_id  visit_id  nurse_mrn  bp_systolic  bp_diastolic  hr_bpm  temp_fahrenheit  o2_sat esi_priority allergy_note
-845         846       865  MRN-10025          128            61      91             98.9      97        ESI-3        Latex
-836         837       856  MRN-10023          102            81      97             99.8      96        ESI-2        Sulfa
-1093       1094      1118  MRN-10021          112            78     100             98.3      99        ESI-5   Penicillin
-168         169       171  MRN-10018          121            77      96             98.7      95        ESI-4          NaN
-115         116       118  MRN-10022          115            74      93             99.6      99        ESI-2          NaN
+     triage_id  visit_id  nurse_mrn  bp_systolic  bp_diastolic  hr_bpm  temp_fahrenheit  o2_sat esi_priority allergy_note
+736        737       753  MRN-10024          131            83      73             98.5      99        ESI-2        Sulfa
+292        293       297  MRN-10024          128            61      99            100.0     100        ESI-3        Sulfa
+308        309       313  MRN-10020          124            88      79             97.4      95        ESI-2        Latex
+747        748       764  MRN-10018          137            61      96            100.7      98        ESI-5        Latex
+141        142       144  MRN-10019          138            73      81            100.8      97        ESI-1        Sulfa
 
 ===== SUMMARY STATISTICS =====
          triage_id     visit_id  nurse_mrn  bp_systolic  bp_diastolic       hr_bpm  temp_fahrenheit       o2_sat esi_priority allergy_note

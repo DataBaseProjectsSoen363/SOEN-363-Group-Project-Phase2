@@ -42,11 +42,11 @@ diagnosing_physician_id    0
 
 ===== SAMPLE RECORDS =====
       diagnosis_id  patient_id  admission_id  icd9_code  diagnosis_date_time  primary_diagnosis  secondary_diagnosis  diagnosing_physician_id
-346            347         427           193      410.9  2026-05-28 22:45:00              False                 True                        9
-1409          1410          31           808      401.9  2026-04-16 10:15:00              False                 True                       12
-1555          1556          98           886      410.9  2026-03-08 06:45:00               True                False                        8
-901            902         530           513      272.4  2026-04-28 16:00:00               True                False                       12
-111            112         535            76      410.9  2026-03-13 06:30:00              False                 True                        8
+2093          2094         291          1185      250.0  2026-02-18 12:30:00              False                 True                        8
+1770          1771         204          1004      410.9  2026-04-18 09:45:00              False                False                       14
+1280          1281           9           732      401.9  2026-07-20 16:00:00              False                 True                       13
+1428          1429         502           821      401.9  2026-07-22 07:45:00               True                False                        4
+1097          1098         595           636      272.4  2026-04-25 10:30:00               True                False                        6
 
 ===== SUMMARY STATISTICS =====
         diagnosis_id   patient_id  admission_id    icd9_code  diagnosis_date_time primary_diagnosis secondary_diagnosis  diagnosing_physician_id

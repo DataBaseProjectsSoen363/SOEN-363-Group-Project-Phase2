@@ -38,12 +38,12 @@ radiologist_conclusion    0
 0
 
 ===== SAMPLE RECORDS =====
-     exam_id  order_id  technician_name     scan_datetime contrast_used                   findings_text             radiologist_conclusion
-102      103       106   Tech B. Martin  04/05/2026 09:00             Y       Aucune anomalie détectée.                            Normal.
-67        68        70   Tech B. Martin  01/07/2026 00:00             N  Fracture non déplacée visible.  Corrélation clinique recommandée.
-254      255       261   Tech B. Martin  30/04/2026 03:00             N  Fracture non déplacée visible.  Corrélation clinique recommandée.
-146      147       151  Tech C. Bernard  19/08/2026 22:00             Y      Pas d'épanchement pleural.  Corrélation clinique recommandée.
-224      225       230   Tech A. Dupont  19/03/2026 13:00             N       Aucune anomalie détectée.                            Normal.
+     exam_id  order_id  technician_name     scan_datetime contrast_used                            findings_text             radiologist_conclusion
+138      139       143   Tech A. Dupont  28/05/2026 16:00             N  Légère opacité au lobe inférieur droit.  Corrélation clinique recommandée.
+247      248       254   Tech B. Martin  26/08/2026 06:00             Y               Pas d'épanchement pleural.  Corrélation clinique recommandée.
+19        20        20   Tech A. Dupont  17/02/2026 19:00             N  Légère opacité au lobe inférieur droit.  Corrélation clinique recommandée.
+160      161       165  Tech C. Bernard  04/02/2026 15:00             N           Fracture non déplacée visible.  Corrélation clinique recommandée.
+225      226       232   Tech B. Martin  21/07/2026 19:00             Y  Légère opacité au lobe inférieur droit.  Corrélation clinique recommandée.
 
 ===== SUMMARY STATISTICS =====
            exam_id     order_id technician_name     scan_datetime contrast_used                   findings_text             radiologist_conclusion

@@ -35,12 +35,12 @@ discharging_doctor_mrn    0
 0
 
 ===== SAMPLE RECORDS =====
-     discharge_id  visit_id discharge_datetime disposition_code followup_date discharging_doctor_mrn
-97             98       103   21/05/2026 11:00             HOME    04/06/2026              MRN-10005
-224           225       232   14/08/2026 21:00              SNF    28/08/2026              MRN-10008
-946           947       987   25/03/2026 09:00              EXP           NaN              MRN-10013
-283           284       292   10/01/2026 17:00              EXP           NaN              MRN-10012
-589           590       613   30/08/2026 17:00             HOME    13/09/2026              MRN-10008
+      discharge_id  visit_id discharge_datetime disposition_code followup_date discharging_doctor_mrn
+152            153       159   13/08/2026 20:00            REHAB           NaN              MRN-10001
+402            403       416   28/01/2026 16:00              EXP           NaN              MRN-10014
+170            171       177   24/06/2026 21:00              EXP           NaN              MRN-10012
+87              88        92   07/09/2026 01:00              SNF    21/09/2026              MRN-10013
+1085          1086      1132   18/08/2026 06:00              EXP           NaN              MRN-10003
 
 ===== SUMMARY STATISTICS =====
         discharge_id     visit_id discharge_datetime disposition_code followup_date discharging_doctor_mrn

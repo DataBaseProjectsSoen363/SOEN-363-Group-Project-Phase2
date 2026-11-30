@@ -38,12 +38,12 @@ surgeon_id             0
 0
 
 ===== SAMPLE RECORDS =====
-     procedure_id  admission_id  patient_id                procedure_name    body_site  procedure_date_time  surgeon_id
-238           239          1166         390               Cholecystectomy  Gallbladder  2026-07-29 09:15:00           6
-236           237          1151         345                  Appendectomy     Appendix  2026-03-03 01:30:00          11
-68             69           364          38  Coronary Artery Bypass Graft        Heart  2026-08-17 00:15:00           2
-189           190           939         703              Knee Replacement    Left Knee  2026-01-08 02:30:00          13
-10             11            59         225  Coronary Artery Bypass Graft        Heart  2026-02-24 07:00:00           8
+     procedure_id  admission_id  patient_id                procedure_name  body_site  procedure_date_time  surgeon_id
+175           176           850         267              Knee Replacement  Left Knee  2026-05-12 17:15:00           2
+153           154           744         720                  Appendectomy   Appendix  2026-01-30 11:15:00           4
+164           165           804         634  Coronary Artery Bypass Graft      Heart  2026-07-13 19:15:00           7
+207           208          1027         624              Knee Replacement  Left Knee  2026-03-29 17:30:00           5
+205           206          1015         423                  Appendectomy   Appendix  2026-07-27 18:15:00           1
 
 ===== SUMMARY STATISTICS =====
         procedure_id  admission_id  patient_id procedure_name body_site  procedure_date_time  surgeon_id

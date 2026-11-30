@@ -44,12 +44,12 @@ phone_number                0
 0
 
 ===== SAMPLE RECORDS =====
-     patient_id              name health_insurance_number life_status                             address  date_birth  gender emergency_contact_number  phone_number
-686         687      Daniel Brown              RAMQ866296       Alive             1217 Guy St, Sherbrooke  1948-05-03    Male             514-555-4115  514-555-4115
-283         284  Jessica Charette              RAMQ178501       Alive            4127 Papineau Ave, Laval  1984-02-06    Male             514-555-7203  514-555-7203
-91           92  Michael Tremblay              RAMQ836833       Alive     2631 PAPINEAU AVE, LONGUEUIL     1996-03-14  Female             514-555-1502  514-555-1502
-717         718       David Smith              RAMQ215485       Alive       1939 Sherbrooke St, Longueuil  1953-10-25  Female             514-555-2389  514-555-2389
-412         413   Amelie Charette              RAMQ417329       Alive         1870 Atwater Ave, Longueuil  1975-06-25    Male             514-555-8270  514-555-8270
+     patient_id              name health_insurance_number life_status                          address  date_birth  gender emergency_contact_number  phone_number
+511         512  Michael Williams              RAMQ311559       Alive  4171 Sherbrooke St, Quebec City  1985-04-07  Female             514-555-2506  514-555-2506
+707         708       John Gagnon              RAMQ349788       Alive        2490 Sherbrooke St, Laval  1984-02-19  Female             514-555-1844  514-555-1844
+86           87  Jessica Charette              RAMQ184714       Alive          2738 Atwater Ave, Laval  1984-05-19  Female             514-555-9692  514-555-9692
+252         253       Sarah Smith              RAMQ516656       Alive     4622 Papineau Ave, Longueuil  2007-12-11  Female             514-555-3451  514-555-3451
+213         214    Emily Charette              RAMQ352792       Alive       4192 Atwater Ave, Montreal  2007-12-21  Female             514-555-7895  514-555-7895
 
 ===== SUMMARY STATISTICS =====
         patient_id           name health_insurance_number life_status                        address  date_birth gender emergency_contact_number  phone_number

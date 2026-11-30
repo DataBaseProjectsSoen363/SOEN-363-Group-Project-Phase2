@@ -35,12 +35,12 @@ surgery_datetime    0
 0
 
 ===== SAMPLE RECORDS =====
-     surgery_id  visit_id surgeon_mrn   proc_code               proc_name  surgery_datetime
-103         104       528   MRN-10006  PROC-BOWEL         Bowel Resection  21/02/2026 07:00
-116         117       652   MRN-10003   PROC-CABG  Coronary Artery Bypass  05/09/2026 03:00
-53           54       292   MRN-10004  PROC-BOWEL         Bowel Resection  04/01/2026 17:00
-62           63       326   MRN-10002   PROC-KNEE        Knee Replacement  23/01/2026 04:00
-8             9        29   MRN-10005  PROC-BOWEL         Bowel Resection  06/09/2026 21:00
+     surgery_id  visit_id surgeon_mrn   proc_code         proc_name  surgery_datetime
+88           89       488   MRN-10011   PROC-KNEE  Knee Replacement  15/03/2026 12:00
+199         200      1023   MRN-10010    PROC-APP      Appendectomy  05/08/2026 03:00
+20           21       122   MRN-10009   PROC-KNEE  Knee Replacement  20/08/2026 04:00
+146         147       786   MRN-10008    PROC-APP      Appendectomy  07/01/2026 19:00
+31           32       186   MRN-10003  PROC-BOWEL   Bowel Resection  13/05/2026 15:00
 
 ===== SUMMARY STATISTICS =====
         surgery_id     visit_id surgeon_mrn   proc_code        proc_name  surgery_datetime

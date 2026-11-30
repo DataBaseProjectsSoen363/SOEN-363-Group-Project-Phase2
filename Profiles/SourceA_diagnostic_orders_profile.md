@@ -44,12 +44,12 @@ order_status                   0
 0
 
 ===== SAMPLE RECORDS =====
-     order_id  admission_id  patient_id  requesting_physician_id requested_examination    request_date_time    clinical_reason_examination  priority order_status
-227       228           985         340                       15           Chest X-Ray  2026-03-02 08:45:00  Evaluate for acute pathology.   Routine    Cancelled
-34         35           140         205                       14       CT Scan - Chest  2026-02-07 22:00:00   Rule out pulmonary embolism.   Urgent     Completed
-83         84           317          31                       10             MRI Brain  2026-08-19 11:45:00  Evaluate for acute pathology.      STAT      Pending
-133       134           537          14                        6       CT Scan - Chest  2026-02-27 03:45:00   Rule out pulmonary embolism.   Routine      Pending
-66         67           238         559                       15       CT Scan - Chest  2026-01-27 07:30:00   Rule out pulmonary embolism.   Routine    Completed
+     order_id  admission_id  patient_id  requesting_physician_id requested_examination    request_date_time    clinical_reason_examination priority order_status
+191       192           830         786                       11       CT Scan - Chest  2026-01-09 06:45:00   Rule out pulmonary embolism.  Routine    Completed
+222       223           956         279                        5  Abdominal Ultrasound  2026-05-19 21:45:00  Evaluate for acute pathology.   Urgent    Completed
+152       153           643          49                        4           Chest X-Ray  2026-05-27 04:45:00  Evaluate for acute pathology.     STAT      Pending
+238       239          1039         781                        3           Chest X-Ray  2026-08-05 13:30:00  Evaluate for acute pathology.  Routine    Completed
+147       148           618         120                        4           Chest X-Ray  2026-07-21 02:00:00  Evaluate for acute pathology.   Urgent    Completed
 
 ===== SUMMARY STATISTICS =====
           order_id  admission_id  patient_id  requesting_physician_id requested_examination    request_date_time    clinical_reason_examination priority order_status

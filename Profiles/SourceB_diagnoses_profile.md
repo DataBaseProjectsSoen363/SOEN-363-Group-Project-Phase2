@@ -36,11 +36,11 @@ attending_doctor    0
 
 ===== SAMPLE RECORDS =====
       diag_id  visit_id  icd9_code     diag_datetime is_primary attending_doctor
-869       870       494      250.0  11/06/2026 14:00         No        MRN-10005
-1030     1031       582      410.9  02/01/2026 02:00         No        MRN-10008
-312       313       172      250.0  27/06/2026 12:00        Yes        MRN-10009
-1969     1970      1101      410.9  03/04/2026 00:00        YES        MRN-10014
-1710     1711       960      250.0  19/04/2026 04:00         No        MRN-10002
+38         39        20      410.9  18/02/2026 19:00        Yes        MRN-10003
+1746     1747       980      272.4  12/05/2026 11:00        Yes        MRN-10014
+756       757       434      410.9  01/05/2026 22:00         No        MRN-10003
+1562     1563       885      410.9  18/01/2026 15:00         No        MRN-10003
+169       170        91      250.0  13/08/2026 01:00         No        MRN-10014
 
 ===== SUMMARY STATISTICS =====
             diag_id     visit_id    icd9_code     diag_datetime is_primary attending_doctor

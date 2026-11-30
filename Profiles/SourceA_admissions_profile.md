@@ -47,12 +47,12 @@ admitting_professional_id    0
 0
 
 ===== SAMPLE RECORDS =====
-      admission_id  patient_id  admission_date_time  discharge_date_time admission_type    admission_source reason_admission insurance_information current_condition  admitting_professional_id
-1040          1041          85  2026-08-19 14:45:00  2026-08-26 14:45:00         Urgent      Emergency Room          Syncope         Public (RAMQ)            Stable                          3
-409            410         578  2026-05-06 11:30:00  2026-05-13 11:30:00       Elective             Walk-in   Abdominal Pain                   NaN          Critical                         15
-702            703         134  2026-01-04 01:30:00  2026-01-10 01:30:00      Emergency      Emergency Room   Abdominal Pain     Private Insurance          Critical                          1
-762            763         547  2026-02-24 14:00:00  2026-03-02 14:00:00    Observation             Walk-in           Trauma         Public (RAMQ)         Improving                          1
-80              81         485  2026-08-10 17:30:00  2026-08-20 17:30:00         Urgent  Physician Referral            Fever         Public (RAMQ)       Observation                          4
+      admission_id  patient_id  admission_date_time  discharge_date_time admission_type admission_source     reason_admission insurance_information current_condition  admitting_professional_id
+1185          1186         271  2026-05-06 17:30:00  2026-05-13 17:30:00       Elective         Transfer                Fever         Public (RAMQ)         Improving                          8
+275            276         277  2026-06-19 22:15:00  2026-06-27 22:15:00    Observation   Emergency Room     Abdominal Pain           Public (RAMQ)         Improving                          3
+364            365         753  2026-04-13 06:30:00  2026-04-19 06:30:00         Urgent   Emergency Room                Fever                   NaN       Observation                          7
+905            906         674  2026-03-17 13:00:00  2026-03-25 13:00:00       Elective   Emergency Room  Shortness of Breath                   NaN          Critical                          4
+762            763         547  2026-02-24 14:00:00  2026-03-02 14:00:00    Observation          Walk-in               Trauma         Public (RAMQ)         Improving                          1
 
 ===== SUMMARY STATISTICS =====
         admission_id   patient_id  admission_date_time  discharge_date_time admission_type admission_source reason_admission insurance_information current_condition  admitting_professional_id

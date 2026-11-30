@@ -39,11 +39,11 @@ order_status      0
 
 ===== SAMPLE RECORDS =====
      order_id  visit_id doctor_mrn               exam_type    order_datetime  priority_level order_status
-194       195      9999  MRN-10012  Echographie Abdominale  31/05/2026 22:00               2    Cancelled
-216       217       818  MRN-10011            X-Ray Thorax  26/05/2026 15:00               2      Pending
-50         51       177  MRN-10001             IRM Cerveau  21/06/2026 00:00               3      PENDING
-284       285      1122  MRN-10005          CT Scan Thorax  29/07/2026 15:00               1    Completed
-155       156       585  MRN-10007          CT Scan Thorax  03/04/2026 19:00               2      Pending
+267       268      1059  MRN-10010            X-Ray Thorax  05/02/2026 05:00               1    Completed
+86         87       339  MRN-10003  Echographie Abdominale  25/05/2026 05:00               4    Completed
+94         95       380  MRN-10015          CT Scan Thorax  08/09/2026 06:00               3    cancelled
+82         83       319  MRN-10006  Echographie Abdominale  27/05/2026 02:00               3    Completed
+262       263      1029  MRN-10008  Echographie Abdominale  28/03/2026 08:00               2    Cancelled
 
 ===== SUMMARY STATISTICS =====
           order_id     visit_id doctor_mrn    exam_type    order_datetime  priority_level order_status

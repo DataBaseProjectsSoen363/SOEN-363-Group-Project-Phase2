@@ -42,11 +42,11 @@ transfer_reason    0
 
 ===== SAMPLE RECORDS =====
      stay_id  visit_id doctor_mrn  ward_type ventilator_used           in_date          out_date        transfer_reason
-312      313      1038  MRN-10012  WARD-SICU               Y  24/07/2026 10:00               NaN  Surveillance continue
-32        33        89  MRN-10011   WARD-ICU               Y  27/01/2026 07:00  01/02/2026 07:00        POST-OPÉRATOIRE
-214      215       714  MRN-10001   WARD-ICU               Y  08/09/2026 18:00  09/09/2026 18:00  Détresse respiratoire
-48        49       137  MRN-10009  WARD-SICU               Y  18/06/2026 07:00  20/06/2026 07:00  DÉTRESSE RESPIRATOIRE
-86        87       262  MRN-10012   WARD-ICU               N  07/05/2026 12:00  12/05/2026 12:00  Surveillance continue
+294      295       979  MRN-10011   WARD-CCU               Y  06/09/2026 18:00  10/09/2026 18:00  DÉTRESSE RESPIRATOIRE
+340      341      1132  MRN-10007   WARD-CCU               Y  09/08/2026 23:00  16/08/2026 23:00  Surveillance continue
+272      273      9999  MRN-10002  WARD-SICU               N  28/03/2026 18:00  01/04/2026 18:00  Surveillance continue
+125      126       434  MRN-10001   WARD-ICU               Y  01/05/2026 21:00  06/05/2026 21:00  Détresse respiratoire
+85        86       251  MRN-10002   WARD-CCU               Y  27/01/2026 16:00  31/01/2026 16:00  DÉTRESSE RESPIRATOIRE
 
 ===== SUMMARY STATISTICS =====
            stay_id     visit_id doctor_mrn ward_type ventilator_used           in_date          out_date        transfer_reason

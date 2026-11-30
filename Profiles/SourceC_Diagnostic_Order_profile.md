@@ -33,11 +33,11 @@ OrderDate        0
 
 ===== SAMPLE RECORDS =====
       id  admission_ref ExamType  DoctorId            OrderDate
-255  256           1045      MRI         4  2026-01-20T15:00:00
-268  269           1116  CT Scan         2  2026-07-04T23:00:00
-38    39            164    X-Ray         6  2026-03-09T19:00:00
-241  242            976      MRI         8  2026-01-29T17:00:00
-112  113            477  CT Scan         9  2026-08-20T20:00:00
+137  138            587    X-Ray         9  2026-09-07T06:00:00
+66    67            287    X-Ray         1  2026-03-06T12:00:00
+245  246            991    X-Ray        14  2026-04-07T04:00:00
+84    85            372  CT Scan         7  2026-01-07T16:00:00
+279  280           1161    X-Ray         4  2026-08-10T02:00:00
 
 ===== SUMMARY STATISTICS =====
                 id  admission_ref ExamType    DoctorId            OrderDate

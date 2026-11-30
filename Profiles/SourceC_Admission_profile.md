@@ -42,11 +42,11 @@ Diagnoses        0
 
 ===== SAMPLE RECORDS =====
         id  patient_ref        AdmissionDate        DischargeDate AdmissionType                   Reason  DoctorId   Diagnoses
-625    626          751  2026-01-24T14:00:00  2026-02-01T14:00:00     Emergency                   Fiebre         1  \n        
-872    873          119  2026-07-31T19:00:00  2026-08-06T19:00:00      Elective                   Fiebre         6  \n        
-407    408         9999  2026-09-03T04:00:00  2026-09-08T04:00:00        Urgent                   Fiebre         4  \n        
-1053  1054          668  2026-07-31T17:00:00  2026-08-05T17:00:00      Elective  Dificultad respiratoria         9  \n        
-875    876           62  2026-02-05T22:00:00  2026-02-10T22:00:00        Urgent           Dolor torácico         1  \n        
+469    470          173  2026-09-06T06:00:00  2026-09-13T06:00:00     Emergency  Dificultad respiratoria        14  \n        
+204    205           82  2026-01-22T18:00:00  2026-01-24T18:00:00      Elective           Dolor torácico         5  \n        
+419    420          792  2026-08-31T09:00:00  2026-09-02T09:00:00     Emergency           Dolor torácico         4  \n        
+18      19          279  2026-05-01T11:00:00  2026-05-08T11:00:00     Emergency           Dolor torácico         8  \n        
+1108  1109          372  2026-03-09T01:00:00  2026-03-19T01:00:00     Emergency           Dolor torácico        15  \n        
 
 ===== SUMMARY STATISTICS =====
                  id  patient_ref        AdmissionDate        DischargeDate AdmissionType  Reason     DoctorId   Diagnoses

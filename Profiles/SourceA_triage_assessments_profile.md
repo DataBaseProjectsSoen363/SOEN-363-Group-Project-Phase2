@@ -56,12 +56,12 @@ triage_priority_level    0
 0
 
 ===== SAMPLE RECORDS =====
-     triage_id  admission_id  nurse_id blood_pressure  heart_rate  respiratory_rate  body_temperature  oxygen_saturation pain_level reported_symptoms known_allergies current_medications    triage_priority_level
-994        995           995      23.0         111/72         107                15              38.4                 98          3             Fever             NaN           Metformin                     stat
-104        105           105      21.0         126/82          62                15              38.1                 96          6         Dizziness      Penicillin                 NaN  High-Priority Emergency
-789        790           790      18.0         114/65          87                13              38.3                 95          9             Fever             NaN          Lisinopril                  Routine
-35          36            36      25.0         114/68         110                14              38.5                 97          7         Dizziness     Sulfa drugs                 NaN                  Routine
-850        851           851      24.0         106/63          91                21              37.8                 92          4  Chest Discomfort     Sulfa drugs          Lisinopril                   Urgent
+     triage_id  admission_id  nurse_id blood_pressure  heart_rate  respiratory_rate  body_temperature  oxygen_saturation pain_level    reported_symptoms known_allergies current_medications    triage_priority_level
+941        942           942      21.0         101/64         100                16              37.3                100          0     Chest Discomfort     Sulfa drugs          Metoprolol                   Urgent
+723        724           724      17.0         106/66         108                20              37.3                 92          4       Abdominal Pain           Latex                 NaN                   Urgent
+443        444           444      18.0         140/61         106                15              37.8                 92          5  Shortness of Breath      Penicillin           Metformin                  routine
+236        237           237      16.0         138/87          90                22              37.7                 96          7       Abdominal Pain      Penicillin             Aspirin                     STAT
+158        159           159      20.0         122/63         105                14              37.2                 97          5     Chest Discomfort         Peanuts             Aspirin  High-Priority Emergency
 
 ===== SUMMARY STATISTICS =====
           triage_id  admission_id     nurse_id blood_pressure   heart_rate  respiratory_rate  body_temperature  oxygen_saturation pain_level    reported_symptoms known_allergies current_medications triage_priority_level

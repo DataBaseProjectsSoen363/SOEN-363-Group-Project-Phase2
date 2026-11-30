@@ -45,11 +45,11 @@ reason_transfer             0
 
 ===== SAMPLE RECORDS =====
      unit_stay_id  admission_id  responsible_physician_id unit_type room_number bed_number      entry_date_time       exit_date_time          reason_transfer
-73             74           267                         6      MICU      Room A      Bed 2  2026-05-25 10:30:00  2026-05-31 11:30:00    Continuous Monitoring
-19             20            69                         8      SICU      Room B      Bed 1  2026-01-13 23:15:00  2026-01-20 17:15:00     Respiratory distress
-190           191           659                         6       ICU      Room A      Bed 4  2026-04-12 20:15:00  2026-04-18 01:15:00    Continuous Monitoring
-327           328          1127                         7      SICU      Room C      Bed 2  2026-06-09 02:30:00  2026-06-10 05:30:00  Hemodynamic instability
-288           289           985                         6      SICU      Room B      Bed 2  2026-03-02 13:45:00  2026-03-07 20:45:00     Respiratory distress
+253           254           858                         2      MICU      Room B      Bed 1  2026-06-09 23:15:00  2026-06-16 20:15:00     Respiratory distress
+271           272           930                         9      MICU      Room C      Bed 2  2026-03-18 21:45:00  2026-03-22 22:45:00  Post-operative recovery
+307           308          1049                         7       ICU      Room C      Bed 2  2026-05-01 02:45:00  2026-05-06 09:45:00  Hemodynamic instability
+76             77           279                         7       ICU      Room A      Bed 2  2026-07-26 12:45:00  2026-07-31 15:45:00  Hemodynamic instability
+60             61           210                        15      CCU       Room A      Bed 1  2026-05-30 12:45:00  2026-06-01 09:45:00    Continuous Monitoring
 
 ===== SUMMARY STATISTICS =====
         unit_stay_id  admission_id  responsible_physician_id unit_type room_number bed_number      entry_date_time       exit_date_time       reason_transfer

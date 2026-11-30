@@ -45,11 +45,11 @@ report_conclusion    0
 
 ===== SAMPLE RECORDS =====
      orderId  visitId  doctorId examType  orderTimestamp  examTimestamp technician report_findings   report_conclusion
-201      202      795        13  CT Scan      1782388800     1782396000     Tech_8    Mild opacity  No acute findings.
-181      182      705        15  CT Scan      1783846800     1783854000     Tech_2          Normal  No acute findings.
-110      111      399        12      MRI      1767837600     1767844800     Tech_9          Normal  No acute findings.
-275      276     1070         3      MRI      1775804400     1775811600     Tech_4    Mild opacity  No acute findings.
-23        24       73        11    X-Ray      1774526400     1774533600     Tech_4    Mild opacity  No acute findings.
+117      118      431         3      MRI      1770346800     1770354000    Tech_10          Normal  No acute findings.
+238      239      947        10      MRI      1775628000     1775635200     Tech_7           Clear  No acute findings.
+297      298     1144         4    X-Ray      1782126000     1782133200     Tech_4    Mild opacity  No acute findings.
+230      231      908        12    X-Ray      1781686800     1781694000     Tech_6          Normal  No acute findings.
+261      262     1041        12    X-Ray      1782385200     1782392400     Tech_5           Clear  No acute findings.
 
 ===== SUMMARY STATISTICS =====
            orderId      visitId    doctorId examType  orderTimestamp  examTimestamp technician report_findings   report_conclusion

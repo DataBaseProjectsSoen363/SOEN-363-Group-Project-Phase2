@@ -36,11 +36,11 @@ exitTimestamp     0
 
 ===== SAMPLE RECORDS =====
      stayId  visitId wardType  doctorId  entryTimestamp  exitTimestamp
-323     324     1082     MICU         7      1771059600   1.771319e+09
-22       23      114     MICU         2      1772031600   1.772550e+09
-204     205      705     SICU         1      1781276400   1.781258e+09
-103     104      403      ICU         9      1780333200   1.780592e+09
-38       39      169     SICU        15      1770332400   1.770764e+09
+230     231      770      ICU         4      1775055600   1.775401e+09
+59       60      232      ICU         8      1779397200   1.779916e+09
+49       50      200     SICU         4      1779490800   1.780096e+09
+98       99      350      CCU         7      1773442800   1.773702e+09
+121     122      454     SICU        15      1781820000   1.782252e+09
 
 ===== SUMMARY STATISTICS =====
             stayId      visitId wardType    doctorId  entryTimestamp  exitTimestamp

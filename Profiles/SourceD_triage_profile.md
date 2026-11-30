@@ -35,12 +35,12 @@ triagePriority    0
 0
 
 ===== SAMPLE RECORDS =====
-      triageId  visitId  nurseId                                                                 vitals                                symptoms triagePriority
-917        918      918     21.0  {'heartRate': 88, 'oxygenSaturation': 100, 'bloodPressure': '124/78'}  ['Dizziness', 'Fatigue', 'Chest Pain']          ESI-2
-4            5        5     18.0   {'heartRate': 99, 'oxygenSaturation': 97, 'bloodPressure': '137/79'}   ['Shortness of Breath', 'Chest Pain']          ESI-5
-230        231      231     23.0   {'heartRate': 62, 'oxygenSaturation': 95, 'bloodPressure': '104/76'}   ['Shortness of Breath', 'Chest Pain']          ESI-4
-717        718      718     16.0   {'heartRate': 94, 'oxygenSaturation': 95, 'bloodPressure': '131/64'}                ['Fatigue', 'Dizziness']          ESI-1
-1189      1190     1190     25.0  {'heartRate': 62, 'oxygenSaturation': 100, 'bloodPressure': '116/81'}                ['Nausea', 'Chest Pain']          ESI-3
+     triageId  visitId  nurseId                                                                vitals                                         symptoms triagePriority
+249       250      250     24.0  {'heartRate': 74, 'oxygenSaturation': 97, 'bloodPressure': '121/70'}           ['Chest Pain', 'Dizziness', 'Fatigue']          ESI-5
+217       218      218     25.0  {'heartRate': 85, 'oxygenSaturation': 98, 'bloodPressure': '114/74'}  ['Fatigue', 'Dizziness', 'Shortness of Breath']          ESI-2
+599       600      600     20.0  {'heartRate': 78, 'oxygenSaturation': 96, 'bloodPressure': '130/62'}                                       ['Nausea']          ESI-2
+932       933      933     18.0  {'heartRate': 74, 'oxygenSaturation': 97, 'bloodPressure': '128/86'}                                      ['Fatigue']          ESI-5
+390       391      391     24.0  {'heartRate': 65, 'oxygenSaturation': 95, 'bloodPressure': '101/62'}           ['Fatigue', 'Dizziness', 'Chest Pain']          ESI-4
 
 ===== SUMMARY STATISTICS =====
            triageId      visitId      nurseId                                                                vitals       symptoms triagePriority

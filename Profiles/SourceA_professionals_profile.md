@@ -32,12 +32,12 @@ license_number     0
 0
 
 ===== SAMPLE RECORDS =====
-    professional_id          full_name         role        specialty license_number
-0                 1     Dr. Amelie Roy   Physician        Cardiology       MD-80239
-2                 3   Dr. Robert Brown    Physician  General Surgery       MD-39260
-13               14  Dr. Jessica Jones    Physician              NaN       MD-70515
-16               17       David Taylor        Nurse              NaN       RN-27947
-1                 2  Dr. Daniel Taylor    Physician       Cardiology       MD-19156
+    professional_id            full_name       role    specialty license_number
+22               23      Daniel Charette      Nurse          NaN       RN-99204
+3                 4  Dr. Rachel Tremblay  physician          NaN       MD-38977
+4                 5    Dr. Michael Brown  Physician   Cardiology       MD-83434
+6                 7  Dr. Rachel Tremblay  Physician  Pulmonology       MD-66045
+15               16          David Brown      NURSE          NaN       RN-75078
 
 ===== SUMMARY STATISTICS =====
         professional_id            full_name       role   specialty license_number

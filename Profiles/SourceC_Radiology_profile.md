@@ -33,11 +33,11 @@ Report        0
 
 ===== SAMPLE RECORDS =====
       id  order_ref             ScanDate Technician      Report
+30    31         31  2026-02-20T00:00:00     Tech_6  \n        
+231  232        232  2026-02-13T22:00:00     Tech_6  \n        
+11    12         12  2026-07-24T21:00:00     Tech_4  \n        
+159  160        160  2026-03-01T21:00:00     Tech_5  \n        
 228  229        229  2026-09-02T11:00:00     Tech_7  \n        
-199  200        200  2026-04-12T06:00:00     Tech_8  \n        
-64    65         65  2026-05-19T00:00:00     Tech_3  \n        
-262  263        263  2026-05-16T11:00:00     Tech_6  \n        
-245  246        246  2026-04-07T06:00:00     Tech_3  \n        
 
 ===== SUMMARY STATISTICS =====
                 id   order_ref             ScanDate Technician      Report

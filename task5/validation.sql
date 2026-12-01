@@ -274,7 +274,7 @@ FROM "Unified_Patients" WHERE dob > CURRENT_DATE
 UNION ALL
 SELECT 'R11', 'Admission not before date of birth', 'Unified_Admissions', count(*)
 FROM "Unified_Admissions" a JOIN "Unified_Patients" p USING (global_patient_id)
-WHERE a.admission_date_time::DATE < p.dob
+WHERE a.admission_date_time::DATE < p.dob;
 
 
 
